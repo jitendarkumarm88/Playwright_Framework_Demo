@@ -73,4 +73,5 @@ test('TC_001_RegistrationTest @sanity', async ({page})=>{
 
 const successMsg = await registrationPage.getSuccessMessage();
      expect(successMsg).toContain('Your Account Has Been Created!');
+     
 });
