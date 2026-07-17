@@ -34,7 +34,7 @@ test('TC_001_RegistrationTest @sanity', async ({page})=>{
 const successMsg = await registrationPage.getSuccessMessage();
      expect(successMsg).toContain('Your Account Has Been Created!');
 }); */
-
+import '../utils/hooks';
 import {expect, test} from '@playwright/test';  
 import {HomePage} from '../pages/HomePage'; 
 import { RegistrationPage } from '../pages/RegistrationPage';

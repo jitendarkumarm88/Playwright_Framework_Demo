@@ -13,9 +13,5 @@ export class TestConfig{
    static email="qedge1234@gmail.com"
    static password="qedge1234@gmail.com"
 static validsearchProduct="iPhone";
-static invalidsearchProduct="iphone1234";
-
-
-
-   
+static invalidsearchProduct="iphone1234";  
 }
