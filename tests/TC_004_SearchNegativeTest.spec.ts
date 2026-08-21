@@ -1,4 +1,4 @@
-
+import '../utils/hooks';
 import {expect, test} from '@playwright/test';  
 import {HomePage} from '../pages/HomePage'
 import { SearchPage } from '../pages/SearchPage';

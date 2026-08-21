@@ -34,7 +34,7 @@ test('TC_001_RegistrationTest @sanity', async ({page})=>{
 const successMsg = await registrationPage.getSuccessMessage();
      expect(successMsg).toContain('Your Account Has Been Created!');
 }); */
-
+import '../utils/hooks';
 import {expect, test} from '@playwright/test';  
 import {HomePage} from '../pages/HomePage'; 
 import { RegistrationPage } from '../pages/RegistrationPage';
@@ -43,7 +43,7 @@ import { TestConfig } from '../testconfig';
 
 test('TC_001_RegistrationTest @sanity', async ({page})=>{   
 
-    await page.goto(TestConfig.appUrl);
+    //await page.goto(TestConfig.appUrl);
 
     let homePage = new HomePage(page);    
     await homePage.clickOnMyAccount();
@@ -58,7 +58,7 @@ test('TC_001_RegistrationTest @sanity', async ({page})=>{
 
                
             let pass=RandomDataUtil.getPassword();
-            //let pass=RandomDataUtil.getPassword();
+
            //let pass2= RandomDataUtil.getRandomPassword(10)
 
         await registrationPage.enterFirstName(fn);
@@ -73,5 +73,4 @@ test('TC_001_RegistrationTest @sanity', async ({page})=>{
 
 const successMsg = await registrationPage.getSuccessMessage();
      expect(successMsg).toContain('Your Account Has Been Created!');
-     
 });

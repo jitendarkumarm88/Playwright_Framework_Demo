@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","21261","TC_001_RegistrationTest @sanity","chromium","2026-07-03","passed","2026-07-03","","TC_001_RegistrationTest.spec.ts","",""
